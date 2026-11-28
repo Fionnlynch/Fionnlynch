@@ -1,61 +1,57 @@
-# 👋 Hi, I'm Fionn Lynch | Aspiring Software Engineer
+# 👋 Hi, I'm Fionn Lynch
 
-A self-driven, problem-solving technologist focused on mastering modern development ecosystems, automated version control workflows, and systems engineering.
+Aspiring Software Developer based in County Meath, Ireland, transitioning into tech from a background in live music and 9+ years of fast-paced retail operations.
+
+> **Current Focus:** Building practical projects in **Python**, **JavaScript**, and **Git**, and preparing for a **FIT Software Development Apprenticeship**.
 
 ---
 
-> [!NOTE]
-> **Interview Status:** Actively preparing for an upcoming Apprentice Software Engineering interview. Pipelining systems knowledge, Git architecture foundations, and client-side multimedia manipulation.
+### 💻 Core Tech Stack & Tools
 
-> [!TIP]
-> Scroll down to review the live Code Base Architectural Blueprint and Branching Strategy maps built natively using semantic markup blocks.
-
-### 💻 Core Tech Stack & Environment
-
-| Technology | Ecosystem Role | Focus Area |
+| Technology | Role | How I Use It |
 | :--- | :--- | :--- |
-| 🍏 **macOS** | Operating System | Unix & Zsh Terminal Execution |
-| 🧡 **Git** | Version Control | Distributed Timeline & Branching |
-| 🖤 **GitHub** | Cloud Platform | Agile Automation & Project Tracking |
-| 💙 **VS Code** | Code Editor | Development Environment & Path Tuning |
+| 🐍 **Python** | Programming Language | Practising core logic, functions, and problem-solving |
+| 🟨 **JavaScript** | Web Development | Building interactive browser tools and DOM manipulation |
+| 🌐 **HTML & CSS** | Frontend Structure | Creating clean, responsive user interfaces |
+| 🧡 **Git & GitHub** | Version Control | Feature branching, pull requests, and issue tracking |
+| 💙 **VS Code & Terminal** | Dev Environment | Writing code and running command-line Git workflows on macOS |
 
 ---
 
-### 🚀 Featured Code Base Architectural Blueprint
+### 🚀 Featured Projects
 
-Below is the production directory layout of my core foundational project, demonstrating strict repository hygiene and environment isolation.
+#### 🎵 [Music Transcription Tool]
+A browser-based audio utility built to help musicians slow down and transcribe tracks locally without uploading files to a server.
+* Built with **JavaScript, HTML5, and CSS3** to load local audio files and adjust playback speed in real time.
+* Inspired by my experience as a touring musician looking for a lightweight practice tool.
+
+#### 🛠 [Git & GitHub Workflow Practice]
+A sandbox repository used to practise clean version control habits strictly through the command line.
+* Practised feature branching, staging, and commit hygiene (`git status`, `add`, `commit`, `push`).
+* Simulated and resolved merge conflicts manually to restore clean branches.
+* Automated GitHub project board updates using pull request keywords (`Closes #1`) and configured a global `.gitignore` to filter out macOS system files.
+
+---
+
+### 🔀 My Git Branching Workflow
 
 ```text
-git-practice/
-├── .gitignore             # Explicit local rules filtering out Mac system junk
-├── README.md              # Project documentation, setup guide & technical summary
-└── notes.txt              # Core technical logs and engineering curriculum references
+[main branch] ───────► (git checkout -b feature-branch) ───► [Local Feature Work]
+                                                                      │
+[GitHub Issue: DONE] ◄─ (Merge PR via "Closes #1") ◄──────────────────┤ (git add & commit)
+                                                                      ▼
+                                                               [git push to GitHub]
 ```
 
 ---
 
-### 🔀 Version Control Pipeline & Branching Strategy
-
-This visual mapping illustrates the exact Git lifecycle I use to build features, resolve conflicts, and automate cloud delivery streams cleanly.
-
-```text
-[Laptop: main branch] ───────► (git checkout -b feature-branch) ───► [Isolated Sandbox]
-                                                                            │
-[Cloud Tracker: DONE] ◄─────── (git merge PR via Closes #1) ◄───────────────┤ (git add . / commit)
-                                                                            ▼
-                                                                     [git push to Cloud]
-```
+### 📚 Current Learning & Reading
+* **Software Engineering Pathway** – IBM SkillsBuild *(In Progress)*
+* **JavaScript Algorithms & Python Foundations** – freeCodeCamp *(In Progress)*
+* **Reading:** *Clean Code* by Robert C. Martin & *The Pragmatic Programmer* by David Thomas and Andrew Hunt
 
 ---
 
-### 📂 Active Portfolios & Code Bases
-* 🛠️ **[Git & GitHub Acceleration Sprint](https://github.com):** A dedicated technical repository showcasing deep execution of enterprise-level version control habits.
-  * **Timeline Clashing:** Engineered intentional merge conflicts, successfully parsing conflict indicators (`<<<<<<<` and `>>>>>>>`) to systematically restore stable environments.
-  * **Automation Triggers:** Implemented terminal-to-cloud mapping scripts using tracking tags to automatically drive project board workflows strictly via Git execution.
-
----
-
-### 📊 Engineering Workflow Metrics
-* 🔄 **Current Objective:** Developing robust automation pipelines and system environment scripts.
-* 🛠️ **System Hygiene:** Configured computer-wide global rules (`.gitignore_global`) to isolate production codebases from localized cache clutter.
-* 📋 **Project Strategy:** Utilizing Git command-line interfaces to bypass UI abstractions and establish foundational tracking intuition.
+### 📫 Connect With Me
+* **LinkedIn:** [linkedin.com/in/fionn-lynch]
+* **Email:** fionnplynchstudios@gmail.com
