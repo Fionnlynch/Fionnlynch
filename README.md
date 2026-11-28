@@ -22,7 +22,7 @@ Aspiring Software Developer based in County Meath, Ireland, transitioning into t
 
 #### 🎵 [Music Transcription Tool]
 A browser-based audio utility built to help musicians slow down and transcribe tracks locally without uploading files to a server.
-* Built with **JavaScript, HTML5, and CSS3** to load local audio files and adjust playback speed in real time.
+* Built with **JavaScript, HTML, and CSS** to load local audio files and adjust playback speed in real time.
 * Inspired by my experience as a touring musician looking for a lightweight practice tool.
 
 #### 🛠 [Git & GitHub Workflow Practice]
