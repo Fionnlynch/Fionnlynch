@@ -50,8 +50,3 @@ A sandbox repository used to practise clean version control habits strictly thro
 * **JavaScript Algorithms & Python Foundations** – freeCodeCamp *(In Progress)*
 * **Reading:** *Clean Code* by Robert C. Martin & *The Pragmatic Programmer* by David Thomas and Andrew Hunt
 
----
-
-### 📫 Connect With Me
-* **LinkedIn:** [://linkedin.com/in/fionn-lynch]
-* **Email:** [fionnplynchstudios@gmail.com]
