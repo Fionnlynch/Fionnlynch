@@ -53,5 +53,5 @@ A sandbox repository used to practise clean version control habits strictly thro
 ---
 
 ### 📫 Connect With Me
-* **LinkedIn:** linkedin.com/in/fionn-lynch
-* **Email:** fionnplynchstudios@gmail.com
+* **LinkedIn:** [://linkedin.com](https://www.://linkedin.com/in/fionn-lynch)
+* **Email:** [fionnplynchstudios@gmail.com]
